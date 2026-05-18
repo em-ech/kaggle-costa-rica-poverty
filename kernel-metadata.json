@@ -1,0 +1,13 @@
+{
+  "id": "emecheverria/hw2-costa-rica-poverty",
+  "title": "HW2 Costa Rica Poverty",
+  "code_file": "HW2_Costa_Rica.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["costa-rican-household-poverty-prediction"],
+  "kernel_sources": []
+}

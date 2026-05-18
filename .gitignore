@@ -1,0 +1,23 @@
+# Kaggle competition data (download separately)
+costa-rican-household-poverty-prediction/
+
+# Training artifacts
+catboost_info/
+kaggle_output/
+build/
+
+# Course assignment PDF
+*.pdf
+
+# Bundled examples (not part of submission)
+examples/
+
+# IDE / system
+.DS_Store
+.claude/
+*.code-workspace
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
